@@ -99,20 +99,7 @@ Tickers: `AAPL AMD AMZN ANET GOOG JNJ LLY META MSFT MU NVDA TSLA` · Data: `2016
 
 ---
 
-## How to run
 
-```bash
-git clone https://github.com/<your-username>/<repo-name>.git
-cd <repo-name>
-pip install -r requirements.txt
-python PortfolioOptimization_Nithin.py
-```
-
-Enter tickers when prompted:
-
-```
-Enter ticker symbols separated by spaces (e.g. AAPL MSFT NVDA): AAPL MSFT NVDA JPM XOM
-```
 
 ### Settings
 
