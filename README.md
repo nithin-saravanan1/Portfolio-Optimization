@@ -70,13 +70,31 @@ The arithmetic expected return overstates what a volatile portfolio compounds to
 
 Tickers: `AAPL MSFT NVDA ...` · Data: `YYYY-MM-DD` to `YYYY-MM-DD`
 
+Tickers: `AAPL AMD AMZN ANET GOOG JNJ LLY META MSFT MU NVDA TSLA` · Data: `2016-12-05` to `2026-12-04`
+
 | | Max Sharpe | Min Variance | Equal Weight |
 |---|---|---|---|
-| Expected return | | | |
-| Volatility | | | |
-| Sharpe ratio | | | |
-| Compound growth | | | |
+| Expected return | 22.1% | 15.8% | 23.0% |
+| Volatility | 19.7% | 15.9% | 31.3% |
+| Sharpe ratio | 0.90 | 0.72 | 0.60 |
+| Compound growth | 20.1% | 14.5% | 18.1% |
 
+**Weights**
+
+| Ticker | Max Sharpe | Min Variance | Equal Weight |
+|---|---|---|---|
+| AAPL | 36.4% | 21.5% | 8.3% |
+| AMD | 0.3% | 0.0% | 8.3% |
+| AMZN | 0.0% | 0.2% | 8.3% |
+| ANET | 5.2% | 0.0% | 8.3% |
+| GOOG | 7.4% | 11.2% | 8.3% |
+| JNJ | 0.0% | 42.6% | 8.3% |
+| LLY | 31.9% | 3.4% | 8.3% |
+| META | 0.0% | 6.6% | 8.3% |
+| MSFT | 8.7% | 12.0% | 8.3% |
+| MU | 0.0% | 2.6% | 8.3% |
+| NVDA | 3.5% | 0.0% | 8.3% |
+| TSLA | 6.6% | 0.0% | 8.3% |
 **Observations:**
 <!-- e.g. how much shrinkage changed the expected returns, how concentrated
 max Sharpe is with and without the cap, how close equal weight comes. -->
