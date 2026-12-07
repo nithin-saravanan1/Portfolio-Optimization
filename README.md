@@ -95,9 +95,7 @@ Tickers: `AAPL AMD AMZN ANET GOOG JNJ LLY META MSFT MU NVDA TSLA` · Data: `2016
 | MU | 0.0% | 2.6% | 8.3% |
 | NVDA | 3.5% | 0.0% | 8.3% |
 | TSLA | 6.6% | 0.0% | 8.3% |
-**Observations:**
-<!-- e.g. how much shrinkage changed the expected returns, how concentrated
-max Sharpe is with and without the cap, how close equal weight comes. -->
+
 
 ---
 
