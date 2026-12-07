@@ -126,6 +126,9 @@ def plot_frontier(portfolios, mu, cov):
     plt.title("Efficient frontier")
     plt.legend()
     plt.tight_layout()
+    import os
+    os.makedirs("images", exist_ok=True)
+    plt.savefig("images/efficient_frontier.png", dpi=150)
     plt.show()
 
 
